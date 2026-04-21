@@ -1,0 +1,59 @@
+1️⃣ Python
+
+Version: Python 3.10+ (you already have 3.13, fine)
+
+Installer: https://www.python.org/downloads/windows/
+
+Make sure to check “Add Python to PATH” during installation
+
+You already have it installed at:
+
+C:\Users\Jomar_B\AppData\Local\Programs\Python\Python313\
+
+Inside this folder: python.exe (terminal) and pythonw.exe (silent)
+
+2️⃣ Python Libraries (install via terminal)
+
+Open CMD (or PowerShell) and install:
+
+pip install plyer schedule pywin32 winshell
+
+3️⃣ PyInstaller (to create EXE)
+pip install pyinstaller
+
+Converts your Python script (daily_backup.pyw) into a standalone Windows .exe
+
+--noconsole ensures it runs silently
+
+Optional: --onefile makes a single EXE file
+
+--to create an EXE
+Example:
+
+pyinstaller --onefile --noconsole daily_backup.pyw
+
+4️⃣ Windows Apps / Settings
+
+Task Scheduler (built into Windows) OR Startup folder:
+
+Option A – Startup folder (easy):
+
+Press Win + R, type shell:startup → Enter
+
+Copy your EXE or shortcut into this folder
+
+✅ This will auto-run the script when Windows starts.
+
+Option B – Task Scheduler (more control):
+
+Open Task Scheduler → Create Task
+
+Trigger → At log on
+
+Action → Start a program → pythonw.exe
+
+Add arguments → path to your script (daily_backup.pyw)
+
+Optional → “Run whether user is logged on or not”
+
+pip install plyer schedule pywin32 winshell pyinstaller

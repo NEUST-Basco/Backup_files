@@ -1,0 +1,15 @@
+How to Use
+
+Save this as:
+
+C:\Users\Jomar_B\Desktop\backup\daily_backup.pyw
+
+Install required Python libraries:
+
+pip install plyer schedule pywin32 winshell
+
+Convert to EXE:
+
+pyinstaller --onefile --noconsole daily_backup.pyw
+
+After building, run the EXE once manually.

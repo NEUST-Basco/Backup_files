@@ -1,0 +1,63 @@
+install
+
+daily_backup.py - pip install plyer schedule and pip install pyinstaller
+
+How to Use
+
+Save this as:
+
+C:\Users\Jomar_B\Desktop\backup\daily_backup.pyw
+
+Install required Python libraries:
+
+pip install plyer schedule pywin32 winshell
+
+Convert to EXE:
+
+pyinstaller --onefile --noconsole daily_backup.pyw
+
+After building, run the EXE once manually.
+
+✅ It will:
+
+Copy itself to Startup automatically
+
+Schedule daily backup at 11:40 PM
+
+Log every run to D:/Backups/backup_log.txt
+
+Show a desktop notification when backup is done
+
+2️⃣ Find the EXE
+
+Go to:
+
+C:\Users\Jomar_B\Desktop\backup\dist\
+
+You should see:
+
+daily_backup.exe
+
+💡 Tip: This is the EXE you can run silently and also place in the Startup folder.
+
+3️⃣ Optional — Move EXE somewhere else
+
+You can copy daily_backup.exe anywhere you want, e.g.:
+
+C:\Users\Jomar_B\AppData\Local\Programs\BackupTool\daily_backup.exe
+
+Then create a shortcut in Startup folder pointing to it.
+
+4️⃣ Quick access to Startup folder
+
+Press Win + R, type:
+
+shell:startup
+
+Copy or shortcut your EXE here → it will auto-run when Windows starts.
+
+
+
+auto_backup.py - pip install plyer
+
+backup_system.py - pip install tqdm

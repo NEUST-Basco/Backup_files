@@ -1,0 +1,21 @@
+1️⃣ Check Windows Startup folder
+
+Press Win + R, type:
+
+shell:startup
+
+Make sure your daily_backup.exe shortcut or file is in this folder.
+
+If it’s there, Windows will try to run it whenever you log in.
+
+2️⃣ Check if the process is running
+
+Press Ctrl + Shift + Esc → open Task Manager
+
+Go to Processes tab
+
+Look for daily_backup.exe or Pythonw.exe (if you used .pyw)
+
+If you see it after login, the script is running.
+
+Pythonw.exe runs silently, so you won’t see a terminal window.
